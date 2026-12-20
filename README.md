@@ -4,15 +4,21 @@
 
 <p align="left">
   <strong>AI Researcher | MS in Data Science (FAST NUCES)</strong><br>
-  
+  I work on making machine learning models reliable: knowing when to trust a prediction, keeping guarantees when the data changes, and testing models honestly.
+</p>
+
+<p align="left">
+  <a href="https://muhammademmadsiddiqui.github.io/">🌐 Website</a> &nbsp;|&nbsp;
+  <a href="https://x.com/MEmmad_Siddiqui">𝕏 X</a> &nbsp;|&nbsp;
+  <a href="mailto:muhammademmadsiddiqui@gmail.com">📧 Email</a>
 </p>
 
 ### 🔬 Research Interests
-* **Trustworthy AI:** Uncertainty Quantification, Conformal Prediction, and OOD Generalization.
-* **Robustness Paradigms:** Adversarial attacks, Probabilistic Robustness, and non-parametric evaluations.
-<!-- 
-* **Threat Mitigation:** Identifying and defending against Evasion Attacks, Backdoors, Model Jailbreaks, and Prompt Injections.
--->
+* **Uncertainty Quantification**
+* **Robustness under Distribution Shift**
+* **Trustworthy Computer Vision**
+* **Self-Supervised Learning**
+* **Vision-Language Models**
 
 ---
 
@@ -34,5 +40,5 @@
 <br />
 
 <div align="center">
-  <img src="https://profile-counter.deno.dev/MuhammadEmmadSiddiqui/count.svg" alt="Visitor's Count" />
+  <img src="https://komarev.com/ghpvc/?username=MuhammadEmmadSiddiqui&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
 </div>
